@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+  <head>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.9.0/jquery.min.js"></script>
+    <style>
+      #box {
+        width: 200px;
+        height: 150px;
+        background: orange;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="box"></div>
+    <br />
+
+    <button id="fadeIn">Fade In</button>
+    <button id="fadeOut">Fade Out</button>
+    <button id="fadeToggle">Fade Toggle</button>
+
+    <script>
+      $("#fadeIn").click(function () {
+        $("#box").fadeIn();
+      });
+
+      $("#fadeOut").click(function () {
+        $("#box").fadeOut();
+      });
+
+      $("#fadeToggle").click(function () {
+        $("#box").fadeToggle();
+      });
+    </script>
+  </body>
+</html>

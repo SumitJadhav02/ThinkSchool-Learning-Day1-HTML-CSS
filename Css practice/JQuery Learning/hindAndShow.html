@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="//ajax.googleapis.com/ajax/libs/jquery/1.9.0/jquery.min.js"></script>
+    <style>
+      .box {
+        padding: 20px;
+        margin: 20px;
+        border: 10px solid black;
+        width: 200px;
+        height: 150px;
+        background-color: aqua;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box" id="box"></div>
+
+    <button id="hide">Hide</button>
+    <button id="show">Show</button>
+
+    <script>
+      $("#hide").click(function () {
+        $("#box").hide();
+      });
+
+      $("#show").click(function () {
+        $("#box").show();
+      });
+    </script>
+  </body>
+</html>

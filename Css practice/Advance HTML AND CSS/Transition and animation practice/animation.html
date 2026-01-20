@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      @keyframes move {
+        from {
+          left: 0;
+        }
+        to {
+          left: 400px;
+        }
+      }
+
+      .box {
+        position: relative;
+        animation: move 2s infinite alternate;
+      }
+
+      .box2 {
+        position: relative;
+        animation: move 1s infinite alternate;
+      }
+
+      .box3 {
+        position: relative;
+        animation: move 3s infinite alternate;
+      }
+
+      .box1 {
+        position: relative;
+        animation: move 4s infinite alternate;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box">
+      <h1>This is animation example</h1>
+    </div>
+    <div class="box1">
+      <h1>This is animation example</h1>
+    </div>
+    <div class="box2">
+      <h1>This is animation example</h1>
+    </div>
+    <div class="box3">
+      <h1>This is animation example</h1>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="//ajax.googleapis.com/ajax/libs/jquery/1.9.0/jquery.min.js"></script>
+    <style>
+      .big {
+        width: 300px;
+        height: 200px;
+        background: orange;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box" id="box">
+      <h1>Box</h1>
+    </div>
+
+    <button id="add">Add</button>
+    <button id="remove">Remove</button>
+
+    <button id="toggle">Toggle</button>
+
+    <script>
+      $("#toggle").click(function () {
+        $("#box").toggleClass("big");
+      });
+    </script>
+
+    <script>
+      $("#add").click(function () {
+        $("#box").addClass("big");
+      });
+
+      $("#remove").click(function () {
+        $("#box").removeClass("big");
+      });
+    </script>
+  </body>
+</html>

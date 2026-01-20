@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="//ajax.googleapis.com/ajax/libs/jquery/1.9.0/jquery.min.js"></script>
+  </head>
+  <body>
+    <button id="btn">click</button>
+
+    <p id="text">OLd Text</p>
+    <button id="btn1">Click me To change text</button>
+
+    <script>
+      $("#btn").click(function () {
+        alert("Hello");
+      });
+
+      $("#btn1").click(function () {
+        $("#text").text("This is new Text");
+      });
+    </script>
+  </body>
+</html>

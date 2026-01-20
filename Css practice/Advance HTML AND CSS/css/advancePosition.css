@@ -1,0 +1,29 @@
+.card {
+  width: 300px;
+  height: 200px;
+  background: aqua;
+  position: relative;
+  margin: 50px;
+}
+
+.badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: tomato;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 6px;
+  z-index: 5;
+}
+
+.fixed-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 12px 18px;
+  background: green;
+  color: white;
+  border: none;
+  border-radius: 50px;
+}

@@ -1,0 +1,19 @@
+@media (max-width: 600px) {
+  body {
+    background-color: gray;
+  }
+
+  .card {
+    background: red;
+    padding: 20px;
+    margin: 20px;
+    border: 8px solid aqua;
+  }
+}
+
+.card {
+  background: yellow;
+  padding: 20px;
+  border: 10px solid black;
+  margin: 20px;
+}
